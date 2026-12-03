@@ -1,4 +1,4 @@
-/* Japan Sick Guide — 白地＋墨＋薬局グリーン1色、緊急だけ赤。骨格は第1弾案5＋章扉の挿絵（追加案2）＋症状チップの絵（追加案1） */
+/* Sick Guide Japan — 白地＋墨＋薬局グリーン1色、緊急だけ赤。骨格は第1弾案5＋章扉の挿絵（追加案2）＋症状チップの絵（追加案1） */
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{--bg:#F7F7F4;--ink:#1D2522;--sub:#5E6A66;--line:#E2E4DF;--acc:#0B7A55;--acc-soft:#E3F2EA;--sos:#C8362B;--warn:#9A6400;
 --f-b:"Inter",system-ui,sans-serif;--f-j:"Noto Sans JP","Hiragino Sans",sans-serif;--ease:cubic-bezier(.2,.8,.2,1);--pop:cubic-bezier(.34,1.5,.64,1);--r:14px;--m:20px}
@@ -16,7 +16,7 @@ a{color:inherit}
 
 header{padding-top:28px}
 .brand{margin:0;font-size:14px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
-.brand::before{content:"";width:20px;height:20px;border-radius:6px;background:var(--acc) url("favicon.svg") center/100%}
+.brand img{display:block;height:43px;width:auto;margin-left:-4px;mix-blend-mode:multiply}
 h1{font-size:34px;line-height:1.08;font-weight:700;margin:14px 0 10px;letter-spacing:-.03em}
 .lede{margin:0 0 20px;color:var(--sub)}
 
