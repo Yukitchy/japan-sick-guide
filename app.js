@@ -1,4 +1,4 @@
-// 検索→症状→薬（タップで詳細ポップアップ）→見せる画面→SOS
+// 検索→症状→薬（タップで詳細ポップアップ）→SOS
 const H=window.HELP,M=window.MEDS,$=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pic=k=>`<img class="il" src="img/${k}.webp" alt="" width="34" height="34">`;
@@ -16,28 +16,14 @@ function chips(){$('#chips').innerHTML=H.symptoms.map(s=>{const on=sel.has(s.id)
 function results(){
   const list=H.symptoms.filter(s=>sel.has(s.id)||hit(s));
   $('#res').innerHTML=list.length?list.map(s=>`<article class="sym" id="s-${s.id}">
-    <div class="sym-h"><h2>${esc(s.en)}<span class="ja">${esc(s.ja)}</span></h2><button class="sel" data-sel="${s.id}">${sel.has(s.id)?'Selected':'Add to list'}</button></div>
+    <div class="sym-h"><h2>${esc(s.en)}<span class="ja">${esc(s.ja)}</span></h2></div>
     <ul class="meds">${s.meds.map(m=>`<li>${row(m,true)}</li>`).join('')}</ul>
     <p class="see"><b>See a doctor if</b>${esc(s.see)}</p></article>`).join('')+`<p class="disc res-disc">${esc(H.disclaimer)}</p>`
   :`<p class="hint">${q.trim()?'No match. Try “fever”, “throat” or 熱.':'Nothing selected yet. Tap a symptom above.'}</p>`;
 }
-function bar(){const b=$('#go');b.textContent=`Show to pharmacist (${sel.size})`;b.setAttribute('aria-disabled',sel.size?'false':'true')}
-function render(){chips();results();bar()}
+function render(){chips();results()}
 function toggle(id){sel.has(id)?sel.delete(id):sel.add(id);render()}
 
-function card(){
-  const ss=H.symptoms.filter(s=>sel.has(s.id)),seen=new Set(),ms=[];
-  ss.forEach(s=>s.meds.forEach(m=>{if(!seen.has(m.id)){seen.add(m.id);ms.push(m)}}));
-  $('#sc').innerHTML=`<div class="show-top"><p class="lab">Show this to the pharmacist</p><button class="close" id="x">Close</button></div>
-  ${ss.map(s=>`<p class="say" lang="ja">${esc(s.say.ja)}</p><p class="say-ro">${esc(s.say.ro)}</p>`).join('')}
-  <p class="ask" lang="ja">${esc(H.ask.ja)}</p><p class="say-ro">${esc(H.ask.ro)}</p>
-  <p class="lab" style="margin-top:24px;color:var(--sub)">I was thinking of</p>
-  <ul class="mlist">${ms.map(m=>`<li>${row(m,false)}</li>`).join('')}</ul>
-  <p class="tap-hint">Tap a medicine for ingredients and price.</p>
-  <p class="disc" style="margin-top:18px">${esc(H.disclaimer)}</p>`;
-  $('#show').classList.add('open');$('#show').scrollTop=0;document.body.style.overflow='hidden';
-}
-function closeCard(){$('#show').classList.remove('open');document.body.style.overflow=''}
 
 const NV='<p class="nv">Not verified — ask the pharmacist.</p>';
 const fmtDate=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
@@ -62,10 +48,7 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-pclose]'))return closePop();
   if(e.target===$('#pop'))return closePop(); // 背景タップ
   const c=e.target.closest('[data-chip]');if(c)return toggle(c.dataset.chip);
-  const s=e.target.closest('[data-sel]');if(s)return toggle(s.dataset.sel);
-  if(e.target.closest('#go')){if(sel.size)card();return}
-  if(e.target.closest('#x'))return closeCard();
-  if(e.target.closest('[data-sos]')){closeCard();$('#emergency').scrollIntoView({behavior:'smooth',block:'start'})}
+  if(e.target.closest('[data-sos]')){$('#emergency').scrollIntoView({behavior:'smooth',block:'start'})}
 });
 $('#pop').addEventListener('cancel',e=>{e.preventDefault();closePop()});
 $('#q').addEventListener('input',e=>{q=e.target.value;chips();results()});

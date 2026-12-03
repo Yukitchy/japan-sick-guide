@@ -22,22 +22,21 @@ with sync_playwright() as p:
             pg.locator('#res [data-med]').first.tap() if tag != 'pc' else pg.locator('#res [data-med]').first.click()
             pg.wait_for_timeout(600); S('2-pop-from-list'); r['pop1'] = pg.evaluate("document.querySelector('#pop').open")
             tap('[data-pclose]'); pg.wait_for_timeout(400); r['closed1'] = not pg.evaluate("document.querySelector('#pop').open")
-            tap('#go'); pg.wait_for_selector('#show.open'); pg.wait_for_timeout(300); S('3-show')
-            r['showmeds'] = pg.locator('#sc [data-med]').count()
-            pg.locator('#sc [data-med]', has_text='新コンタック').first.scroll_into_view_if_needed()
-            pg.locator('#sc [data-med]', has_text='新コンタック').first.click(); pg.wait_for_timeout(700); S('4-pop-contac')
+            r['nogo'] = pg.locator('#go, #show').count() == 0 and 'pharmacist (' not in pg.inner_text('body')
+            pg.locator('#res [data-med]', has_text='新コンタック').first.scroll_into_view_if_needed()
+            pg.locator('#res [data-med]', has_text='新コンタック').first.click(); pg.wait_for_timeout(700); S('4-pop-contac')
             box = pg.evaluate("(()=>{const r=document.querySelector('#pop').getBoundingClientRect();return [r.left,r.right,r.top,r.bottom,innerWidth,innerHeight]})()")
             r['popfits'] = box[0] >= -1 and box[1] <= box[4] + 1 and box[2] >= 0 and box[3] <= box[5] + 1
             r['popwide'] = pg.evaluate("document.querySelector('#pop').scrollWidth<=document.querySelector('#pop').clientWidth")
             pg.evaluate("document.querySelector('#pop').scrollTop=9999"); pg.wait_for_timeout(150); S('5-pop-bottom')
             pg.keyboard.press('Escape'); pg.wait_for_timeout(400); r['closed2'] = not pg.evaluate("document.querySelector('#pop').open")
-            tap('#x'); pg.wait_for_timeout(200); tap('[data-sos]'); pg.wait_for_timeout(1000); S('6-sos')
+            tap('[data-sos]'); pg.wait_for_timeout(1000); S('6-sos')
             r['sosTop'] = round(pg.evaluate("document.querySelector('#emergency').getBoundingClientRect().top"))
             r['overflow'] = pg.evaluate("document.documentElement.scrollWidth>innerWidth")
             r['broken'] = pg.evaluate("[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src)")
         except Exception as e:
             errs.append(repr(e)[:300])
-        good = (r.get('search') == 1 and r.get('res') == 2 and r.get('pop1') and r.get('closed1') and r.get('showmeds', 0) >= 5
+        good = (r.get('search') == 1 and r.get('res') == 2 and r.get('pop1') and r.get('closed1') and r.get('nogo')
                 and r.get('popfits') and r.get('popwide') and r.get('closed2') and -2 <= r.get('sosTop', -99) < 200
                 and not r.get('overflow') and not r.get('broken') and not errs and not bad)
         ok &= bool(good)
