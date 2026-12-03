@@ -140,3 +140,116 @@ section.ch>.lab{margin-bottom:10px}
 .stag>*{animation:in .35s var(--ease) both}
 .stag>*:nth-child(2){animation-delay:.04s}.stag>*:nth-child(3){animation-delay:.08s}.stag>*:nth-child(4){animation-delay:.12s}.stag>*:nth-child(n+5){animation-delay:.16s}
 @media (prefers-reduced-motion:reduce){*,*::backdrop{animation:none!important;transition:none!important}}
+
+/* ===== 下固定タブ 案3（mina-jsg-tabbar-01/tabs.css をそのまま） ===== */
+/* 下固定タブ型の共通骨格。色・書体は本番 app.css（base.css）をそのまま使う */
+.app{height:100dvh;min-height:0;display:flex;flex-direction:column;padding:0;overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:6px var(--m);border-bottom:1px solid var(--ink)}
+.top h1{font-size:22px;margin:0;line-height:1.15;display:flex;align-items:center;gap:10px}
+.top h1::before{content:"";flex:0 0 22px;height:22px;border-radius:6px;background:var(--acc) url("img/sgj-touch-6-180.png") center/100%}
+main{flex:1;overflow:auto;padding:10px var(--m) 14px;overscroll-behavior:contain}
+.hint{border-top:0;padding:12px 0}
+.ic{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.gap{height:16px}
+.lab.sec{margin:20px 0 4px}
+.sec+.cts .ct:first-child,.sec+.phs .ph:first-child{border-top:0}
+
+/* タブバー */
+nav.tb{display:flex;background:#fff;border-top:1px solid var(--line);padding:0 4px env(safe-area-inset-bottom)}
+nav.tb button{flex:1;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;font-weight:600;color:var(--sub);position:relative}
+nav.tb button[aria-current=page]{color:var(--acc)}
+nav.tb button[aria-current=page]::before{content:"";position:absolute;top:-1px;left:22%;right:22%;height:2px;background:var(--acc)}
+nav.tb .red{color:var(--sos)}
+nav.tb .red[aria-current=page]{color:var(--sos)}nav.tb .red[aria-current=page]::before{background:var(--sos)}
+/* 案4 中央の丸いSOS */
+nav.tb .big{flex:0 0 76px}
+nav.tb .big .ic{width:28px;height:28px;color:#fff;background:var(--sos);border-radius:50%;padding:13px;box-sizing:content-box;margin-top:-26px;box-shadow:0 4px 14px #C8362B55}
+nav.tb .big span{color:var(--sos)}
+nav.tb .big[aria-current=page]::before{display:none}
+
+/* 右上SOS（案2） */
+.sos-top{min-height:44px;padding:0 16px;border-radius:var(--r);background:var(--sos);color:#fff;font-weight:700;font-size:15px}
+.sos-lab{color:var(--sos);margin:6px 0 4px}
+
+/* 症状4×2タイル（案1） */
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0;padding:0;list-style:none}
+.sg button{width:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 2px;border:1px solid var(--line);border-radius:12px;background:#fff;text-align:center;transition:background .2s,color .2s}
+.sg .en{font-size:12px;font-weight:600;line-height:1.2}
+.sg .ja{font-size:12px;color:var(--sub);line-height:1.2}
+.sg [aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.sg [aria-pressed=true] .ja{color:#ffffffcc}
+.sg .il{border-radius:8px;background:#fff}
+.out{margin-top:12px;border-top:1px solid var(--ink)}
+.out .lab{padding-top:10px}
+.out .lab .ja{color:var(--sub);letter-spacing:0;margin-left:6px;font-weight:500}
+.out .med,.acc .med{padding:8px 0}
+
+/* 横スクロールチップ（案2・案5） */
+.chips.row{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1*var(--m));padding:0 var(--m) 4px;scrollbar-width:none}
+.chips.row::-webkit-scrollbar{display:none}
+.chips.row li{flex:0 0 auto}
+
+/* 大タイル2×4・押し込み（案3） */
+.st{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0;padding:0;list-style:none}
+.st button{width:100%;min-height:112px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:0;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);background:#fff;text-align:left;position:relative}
+.st .il{position:absolute;top:8px;right:8px}
+.st .en{font-size:17px;font-weight:700;letter-spacing:-.01em}
+.st .ja{font-size:13px;color:var(--sub)}
+.back{display:inline-flex;align-items:center;gap:4px;min-height:44px;font-weight:600;color:var(--acc);margin:-6px 0 0 -6px}
+.back .ic{width:20px;height:20px}
+.ph-h{display:flex;align-items:center;gap:12px;padding:4px 0 10px;border-bottom:1px solid var(--ink)}
+.ph-h h2{font-size:24px}.ph-h .ja{margin:0;color:var(--sub)}
+
+/* 開閉リスト（案4） */
+.acc{list-style:none;margin:0;padding:0}
+.acc>li{border-top:1px solid var(--line)}.acc>li:first-child{border-top:0}
+.acc>li>button{width:100%;min-height:52px;display:grid;grid-template-columns:34px auto 1fr 24px 16px;align-items:center;gap:10px;text-align:left}
+.acc .en{font-weight:600}.acc .ja{font-size:13px;color:var(--sub)}
+.acc .n{font-size:12px;color:var(--sub);text-align:right;font-variant-numeric:tabular-nums}
+.acc .chev{transition:transform .2s var(--ease)}
+.acc .o>button .chev{transform:rotate(90deg)}
+.acc .o>button .en{color:var(--acc)}
+.acc>li>button{min-height:46px}
+.acc .in{padding:0 0 10px;animation:in .2s var(--ease)}
+.mrow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0;padding:0;list-style:none}
+.mrow button{width:100%;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.mrow img{width:64px;height:64px;object-fit:contain}
+.mrow .ja{font:600 12px/1.3 var(--f-j);text-align:center;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:31px}
+.acc .see{margin-top:8px;font-size:13px}
+
+/* 棚（案5） */
+.shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.shelf button{width:100%;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border:1px solid var(--line);border-radius:12px;background:#fff;animation:in .2s var(--ease)}
+.shelf img{width:100%;aspect-ratio:1;height:auto;object-fit:contain}
+.shelf .ja{font:600 12px/1.3 var(--f-j);text-align:center;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:31px}
+.shelf~.see{margin-top:12px}
+.shelf.all .ja{display:none}
+.shelf.few{grid-template-columns:repeat(3,1fr)}
+
+/* フレーズ・目安・連絡先をファーストビューに詰める */
+.phs .ph{padding:5px 0}
+.phs .ph .en{font-size:13px;line-height:1.3}
+.phs .ph .jp{font-size:17px;line-height:1.3;margin:1px 0 0}
+.phs .ph .ro{line-height:1.3;margin:0}
+.tier{margin:12px 0 0}.tier:first-child{margin-top:4px}
+.tier ul{font-size:14px}
+.cts .ct{padding:10px 0}
+.cts .ct .n{font-size:24px}
+.disc.big{font-size:14px;color:var(--ink)}
+
+/* 2周目: 見出しの折り返し・タイルの重なり・はみ出しを詰める */
+.top h1{white-space:nowrap;flex:1;min-width:0}
+.sg button{min-height:74px;padding:4px 2px}
+.sg .il{width:36px;height:36px}
+.out .med{padding:6px 0}
+.out .med-what{display:none}
+.phs .ph{padding:4px 0}
+.st button{justify-content:space-between;padding:10px 12px 10px}
+.st .il{position:static;width:52px;height:52px}
+.st .en{font-size:16px;margin-top:6px}
+.acc>li>button{min-height:44px}
+.mrow img{width:52px;height:52px}
+.pc :focus:not(:focus-visible){outline:0}
+.mrow button{padding:4px 4px 6px;gap:2px}.acc .in{padding-bottom:6px}
+.sos-lab:focus{outline:0}
+.acc>li>button{min-height:43px}
