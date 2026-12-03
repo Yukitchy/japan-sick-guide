@@ -1,0 +1,844 @@
+[
+ {
+  "ja": "ペラックT錠a",
+  "en": "Pelack T Tablets a",
+  "en_official": true,
+  "maker": "第一三共ヘルスケア",
+  "kubun": "第3類医薬品",
+  "official_url": "https://www.daiichisankyo-hc.co.jp/products/details/pelack_t_tab/",
+  "ingredients_basis": "6錠中（成人15歳以上の1日量＝1回2錠×3回）。PMDA添付文書(340028_K2411000010_01_01)と公式英語PDFで確認",
+  "ingredients": [
+   {
+    "ja": "トラネキサム酸",
+    "en": "Tranexamic acid",
+    "amount": "750mg"
+   },
+   {
+    "ja": "カンゾウ粗エキス（原生薬として990mg）",
+    "en": "Crude glycyrrhiza (licorice) extract (equivalent to 990mg crude drug)",
+    "amount": "198mg"
+   },
+   {
+    "ja": "ピリドキシン塩酸塩（ビタミンB6）",
+    "en": "Pyridoxine hydrochloride (vitamin B6)",
+    "amount": "50mg"
+   },
+   {
+    "ja": "リボフラビン（ビタミンB2）",
+    "en": "Riboflavin (vitamin B2)",
+    "amount": "12mg"
+   },
+   {
+    "ja": "L-アスコルビン酸ナトリウム（ビタミンCナトリウム）",
+    "en": "Sodium ascorbate (vitamin C sodium)",
+    "amount": "500mg"
+   }
+  ],
+  "age_note": "成人(15歳以上)2錠・7歳以上15歳未満1錠を1日3回。7歳未満は服用不可",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B07WJPTKL3",
+  "asin": "B07WJPTKL3",
+  "amazon_title": "【第3類医薬品】ペラックT錠a 36錠",
+  "price_jpy": 1000,
+  "pack": "36錠",
+  "seller": "ウエルシアドットコム",
+  "image_url": "https://m.media-amazon.com/images/I/81UMgub5K+L._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "notes": "Amazonの商品名は「ペラックT錠a」（現行品）。旧「ペラックT錠」は有効成分同量でカンゾウ乾燥エキス表記・添加物違い。眠くなる成分を含まないと公式に記載（抗ヒスタミン剤なし）。公式画像: https://www.daiichisankyo-hc.co.jp/library/content/img_library/image/pelack_t_tab_1N035_main.jpg（HTTP200確認）。出品者はマーケットプレイス（変動あり）",
+  "price_checked": "2026-12-03",
+  "id": "perak",
+  "age": "Not for under 7",
+  "basis_en": "Per 6 tablets (adult daily dose: 2 tablets, 3 times a day)",
+  "maker_en": "Daiichi Sankyo Healthcare"
+ },
+ {
+  "ja": "龍角散ダイレクト スティック ミント",
+  "en": "Ryukakusan Direct Stick (Mint)",
+  "en_official": true,
+  "maker": "株式会社龍角散",
+  "kubun": "第3類医薬品",
+  "official_url": "https://www.ryukakusan.co.jp/product/detail/direct_mint/",
+  "ingredients_basis": "6包(4.2g、大人1日量)中。公式ページ・公式英語PDF・PMDA(850037_J0801000541_05_01)で確認",
+  "ingredients": [
+   {
+    "ja": "キキョウ末",
+    "en": "Powdered Platycodon root",
+    "amount": "84.0mg"
+   },
+   {
+    "ja": "セネガ末",
+    "en": "Powdered Senega",
+    "amount": "4.2mg"
+   },
+   {
+    "ja": "カンゾウ末",
+    "en": "Powdered Glycyrrhiza (licorice)",
+    "amount": "102.0mg"
+   },
+   {
+    "ja": "キョウニン",
+    "en": "Apricot kernel",
+    "amount": "15.0mg"
+   },
+   {
+    "ja": "ニンジン末",
+    "en": "Powdered Ginseng",
+    "amount": "84.0mg"
+   },
+   {
+    "ja": "アセンヤク末",
+    "en": "Powdered Gambir",
+    "amount": "8.4mg"
+   }
+  ],
+  "age_note": "大人(15歳以上)1包・11-14歳2/3包・7-10歳1/2包・3-6歳1/3包を1日6回(2時間以上あける)。3歳未満は服用不可",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B007Q9573S",
+  "asin": "B007Q9573S",
+  "amazon_title": "【第3類医薬品】龍角散ダイレクトスティックミント 16包",
+  "price_jpy": 529,
+  "pack": "16包",
+  "seller": "Amazon.co.jp",
+  "image_url": "https://m.media-amazon.com/images/I/610PZOYl4vL._AC_SL1378_.jpg",
+  "image_source": "amazon",
+  "notes": "公式に「眠くなる成分未配合」。ミント版を主SKUとして採用（ピーチはB007Q96Z2U ¥695・添加物の着色料が異なる）",
+  "price_checked": "2026-12-03",
+  "id": "ryukakusan",
+  "age": "Not for under 3",
+  "basis_en": "Per 6 sticks (adult daily dose)",
+  "maker_en": "Ryukakusan"
+ },
+ {
+  "ja": "のどぬ～るスプレー",
+  "en": "Nodonool Spray",
+  "en_official": false,
+  "maker": "小林製薬",
+  "kubun": "第3類医薬品",
+  "official_url": "https://www.kobayashi.co.jp/seihin/nn_s/",
+  "ingredients_basis": "100mL中。公式ページと公式英語PDF(nn_s_en.pdf、英語表記は'Throat Disinfectant のどぬ～るスプレー')で確認",
+  "ingredients": [
+   {
+    "ja": "ヨウ素",
+    "en": "Iodine",
+    "amount": "0.5g"
+   }
+  ],
+  "age_note": "2歳未満の乳幼児は使用不可。妊娠中・授乳中・甲状腺疾患・ヨウ素アレルギーの人も使用不可。小児は保護者の監督下",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B000YZN4OK",
+  "asin": "B000YZN4OK",
+  "amazon_title": "【第3類医薬品】のどぬ~るスプレーB 15mL",
+  "price_jpy": 981,
+  "pack": "15mL",
+  "seller": "Amazon.co.jp",
+  "image_url": "https://m.media-amazon.com/images/I/81SKvwvBNzL._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "notes": "英語の正式商品名は無く、英語版説明書は和名併記のみ(Throat Disinfectant)。眠気の記載は添付文書(英語版)に無し→false。25mL版はB000YZL4HO ¥1,480。公式画像候補: https://www.kobayashi.co.jp/seihin/nn_s/img/main.jpg（未取得確認）",
+  "price_checked": "2026-12-03",
+  "id": "nodonuru",
+  "age": "Not for under 2 · avoid if pregnant or iodine allergy",
+  "basis_en": "Per 100 mL",
+  "maker_en": "Kobayashi Pharmaceutical"
+ },
+ {
+  "ja": "タイレノールA",
+  "en": "Tylenol A",
+  "en_official": true,
+  "maker": "JNTLコンシューマーヘルス（販売: アリナミン製薬）",
+  "kubun": "第2類医薬品",
+  "official_url": "https://www.tylenol.jp/products-tylenol",
+  "ingredients_basis": "1錠中。tylenol.jp・PMDA(480018_J0601013063_05_01)で確認。英語名はalinamin-kenko.jp/en/の'TYLENOL A'",
+  "ingredients": [
+   {
+    "ja": "アセトアミノフェン",
+    "en": "Acetaminophen (paracetamol)",
+    "amount": "300mg"
+   }
+  ],
+  "age_note": "成人(15歳以上)1回1錠・1日3回まで(4時間以上あける)。15歳未満は服用不可",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B0CKDQ8ZNG",
+  "asin": "B0CKDQ8ZNG",
+  "amazon_title": "【第2類医薬品】タイレノールA 20錠",
+  "price_jpy": 921,
+  "pack": "20錠",
+  "seller": "Amazon.co.jp",
+  "image_url": "https://m.media-amazon.com/images/I/71HugXQs4kL._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "notes": "眠気の記載は添付文書に無し(PMDA確認)。販売元はアリナミン製薬との記載(検索結果)で、PMDA相談窓口はJNTL。公式画像候補はtylenol.jpのog:image(未個別確認)",
+  "price_checked": "2026-12-03",
+  "id": "tylenol",
+  "age": "Not for under 15",
+  "basis_en": "Per 1 tablet (1 dose)",
+  "maker_en": "JNTL Consumer Health"
+ },
+ {
+  "ja": "バファリンA",
+  "en": "Bufferin A",
+  "en_official": true,
+  "maker": "ライオン",
+  "kubun": "指定第2類医薬品",
+  "official_url": "https://www.lion.co.jp/ja/products/189",
+  "ingredients_basis": "2錠中(1回量)。PMDA(840001_J0601001404_06_01)と公式英語PDF(BufferinA_e.pdf、2026年1月改訂版)で確認",
+  "ingredients": [
+   {
+    "ja": "アスピリン（アセチルサリチル酸）",
+    "en": "Aspirin (acetylsalicylic acid)",
+    "amount": "660mg"
+   },
+   {
+    "ja": "合成ヒドロタルサイト（ダイバッファーHT）",
+    "en": "Synthetic hydrotalcite (Dibuffer HT)",
+    "amount": "200mg"
+   }
+  ],
+  "age_note": "成人(15歳以上)1回2錠・1日2回まで(6時間以上あける)。15歳未満は服用不可。出産予定日12週以内の妊婦は服用不可",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B00F4J4U0I",
+  "asin": "B00F4J4U0I",
+  "amazon_title": "【指定第2類医薬品】バファリンA 20錠",
+  "price_jpy": 648,
+  "pack": "20錠",
+  "seller": "くすりのグッドラック",
+  "image_url": "https://m.media-amazon.com/images/I/61wX1nSfxtL._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "notes": "公式に「眠くなる成分無配合」。出品者はマーケットプレイス。公式画像: https://doc.lion.co.jp/uploads/grn/product/normal_image/189/bufferinA.png（og:imageより）",
+  "price_checked": "2026-12-03",
+  "id": "bufferin",
+  "age": "Not for under 15",
+  "basis_en": "Per 2 tablets (1 dose)",
+  "maker_en": "Lion"
+ },
+ {
+  "ja": "イブA錠",
+  "en": "EVE A Tablets",
+  "en_official": true,
+  "maker": "エスエス製薬",
+  "kubun": "指定第2類医薬品",
+  "official_url": "https://www.ssp.co.jp/eve/products/evea/",
+  "ingredients_basis": "2錠中(1回量)。公式ページ・PMDA(170039_J0601001092_09_01)・公式英語PDF(EVEA_TABLETS_ENG_package_insert.pdf)で確認",
+  "ingredients": [
+   {
+    "ja": "イブプロフェン",
+    "en": "Ibuprofen",
+    "amount": "150mg"
+   },
+   {
+    "ja": "アリルイソプロピルアセチル尿素",
+    "en": "Allylisopropylacetylurea",
+    "amount": "60mg"
+   },
+   {
+    "ja": "無水カフェイン",
+    "en": "Anhydrous caffeine",
+    "amount": "80mg"
+   }
+  ],
+  "age_note": "成人(15歳以上)1回2錠・1日3回まで(4時間以上あける)。15歳未満は服用不可",
+  "drowsy": true,
+  "amazon_url": "https://www.amazon.co.jp/dp/B0FDW7JRQ2",
+  "asin": "B0FDW7JRQ2",
+  "amazon_title": "【指定第2類医薬品】イブA錠 36錠",
+  "price_jpy": 680,
+  "pack": "36錠",
+  "seller": "ゴダイドラッグ店",
+  "image_url": "https://m.media-amazon.com/images/I/61VxVatnnBL._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "notes": "添付文書に「服用後、乗物又は機械類の運転操作をしないでください(眠気等があらわれることがあります)」「副作用: 便秘、眠気」とあるためdrowsy=true。出品者はマーケットプレイス",
+  "price_checked": "2026-12-03",
+  "id": "evea",
+  "age": "Not for under 15",
+  "basis_en": "Per 2 tablets (1 dose)",
+  "maker_en": "SS Pharmaceutical"
+ },
+ {
+  "ja": "新コンタックせき止めダブル持続性",
+  "en": "Shin Contac Cough Stop Double (long-acting)",
+  "en_official": false,
+  "maker": "Haleonジャパン株式会社",
+  "kubun": "第2類医薬品",
+  "official_url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/252127_K1703000073_04_01",
+  "ingredients_basis": "2カプセル中（成人1日量：1回1カプセル×1日2回）",
+  "ingredients": [
+   {
+    "ja": "デキストロメトルファン臭化水素酸塩水和物",
+    "en": "Dextromethorphan hydrobromide hydrate",
+    "amount": "60mg"
+   },
+   {
+    "ja": "ジプロフィリン",
+    "en": "Diprophylline",
+    "amount": "200mg"
+   }
+  ],
+  "age_note": "成人（15歳以上）のみ。15歳未満の小児は服用しないこと",
+  "drowsy": true,
+  "amazon_url": "https://www.amazon.co.jp/dp/B06ZZVWJ8V",
+  "asin": "B06ZZVWJ8V",
+  "amazon_title": "【第2類医薬品】新コンタックせき止めダブル持続性 24カプセル",
+  "price_jpy": 2010,
+  "pack": "24カプセル",
+  "price_checked": "2026-12-03",
+  "image_url": "https://m.media-amazon.com/images/I/61C24aziTeL._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "seller": "drug forTress (3rd party seller)",
+  "notes": "English name not verified from a maker English site/package; romanization given. Source: PMDA 添付文書 page (HTML). Label: 服用後、乗物又は機械類の運転操作をしないでください（眠気等があらわれることがあります）. Amazon brand name shown as 'Contac'. Do not combine with other cough/cold, antihistamine products.",
+  "official_image_url": null,
+  "id": "contac",
+  "age": "Not for under 15",
+  "basis_en": "Per 2 capsules (adult daily dose: 1 capsule, twice a day)",
+  "maker_en": "Haleon Japan"
+ },
+ {
+  "ja": "新ブロン液エース",
+  "en": "Shin Bron Liquid Ace",
+  "en_official": false,
+  "maker": "エスエス製薬株式会社",
+  "kubun": "指定第2類医薬品",
+  "official_url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/170039_J0601012517_12_01",
+  "ingredients_basis": "60mL中（用法上の最大量＝1回10mL×1日6回。通常は1回10mL×1日3回）",
+  "ingredients": [
+   {
+    "ja": "ジヒドロコデインリン酸塩",
+    "en": "Dihydrocodeine phosphate",
+    "amount": "30mg"
+   },
+   {
+    "ja": "グアイフェネシン",
+    "en": "Guaifenesin",
+    "amount": "170mg"
+   },
+   {
+    "ja": "クロルフェニラミンマレイン酸塩",
+    "en": "Chlorphenamine maleate",
+    "amount": "12mg"
+   },
+   {
+    "ja": "無水カフェイン",
+    "en": "Caffeine (anhydrous)",
+    "amount": "62mg"
+   }
+  ],
+  "age_note": "成人・15歳以上 10mL／12〜14歳 6.6mL／12歳未満は服用しないこと",
+  "drowsy": true,
+  "amazon_url": "https://www.amazon.co.jp/dp/B00B0L3M80",
+  "asin": "B00B0L3M80",
+  "amazon_title": "【指定第2類医薬品】新ブロン液エース 120mL",
+  "price_jpy": 1100,
+  "pack": "120mL",
+  "price_checked": "2026-12-03",
+  "image_url": "https://m.media-amazon.com/images/I/81qEGVbXs7L._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "seller": "トミヤク富士見台薬局 (3rd party seller)",
+  "notes": "English name not verified from a maker English site/package; romanization given. Source: PMDA 添付文書 page; PMDA risk field shows 第「２」類 (bracketed 2 = 指定第2類; Amazon title also says 指定第2類). Contains dihydrocodeine (opioid-derived antitussive, with misuse-caution) and alcohol per additives. Label: 運転操作をしない（眠気等）.",
+  "official_image_url": null,
+  "id": "bron",
+  "age": "Not for under 12",
+  "basis_en": "Per 60 mL (maximum daily amount: 10 mL up to 6 times)",
+  "maker_en": "SS Pharmaceutical"
+ },
+ {
+  "ja": "パブロン鼻炎カプセルSα",
+  "en": "Pabron Rhinitis Capsules Sα",
+  "en_official": false,
+  "maker": "大正製薬株式会社",
+  "kubun": "指定第2類医薬品",
+  "official_url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/400059_J1501000205_04_01",
+  "ingredients_basis": "2カプセル中（1回量2カプセル、12時間ごと1日2回）",
+  "ingredients": [
+   {
+    "ja": "塩酸プソイドエフェドリン",
+    "en": "Pseudoephedrine hydrochloride",
+    "amount": "60mg"
+   },
+   {
+    "ja": "マレイン酸カルビノキサミン",
+    "en": "Carbinoxamine maleate",
+    "amount": "6mg"
+   },
+   {
+    "ja": "ベラドンナ総アルカロイド",
+    "en": "Belladonna total alkaloids",
+    "amount": "0.2mg"
+   },
+   {
+    "ja": "無水カフェイン",
+    "en": "Caffeine (anhydrous)",
+    "amount": "50mg"
+   }
+  ],
+  "age_note": "15歳以上のみ。15歳未満は服用しないこと",
+  "drowsy": true,
+  "amazon_url": "https://www.amazon.co.jp/dp/B014R3D4UI",
+  "asin": "B014R3D4UI",
+  "amazon_title": "【指定第2類医薬品】パブロン鼻炎カプセルSα 24カプセル",
+  "price_jpy": 826,
+  "pack": "24カプセル",
+  "price_checked": "2026-12-03",
+  "image_url": "https://m.media-amazon.com/images/I/71XaovlEToL._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "seller": "Amazon.co.jp",
+  "notes": "English name not verified from a maker English site/package; romanization given. Source: PMDA 添付文書 page. Pseudoephedrine content: a stimulant, restricted in some countries; relevant to travelers. Label: 眠気や目のかすみ等 → 運転操作をしない. Also sold as 48カプセル (B014R3DBPG, 1980 JPY).",
+  "official_image_url": null,
+  "id": "pabronbien",
+  "age": "Not for under 15",
+  "basis_en": "Per 2 capsules (1 dose, every 12 hours)",
+  "maker_en": "Taisho Pharmaceutical"
+ },
+ {
+  "ja": "アレグラFX",
+  "en": "Allegra FX",
+  "en_official": false,
+  "maker": "久光製薬株式会社（Amazon表示）／製造販売: エスエス製薬株式会社（PMDA表示）",
+  "kubun": "第2類医薬品",
+  "official_url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/170039_J1201000287_09_02",
+  "ingredients_basis": "2錠中（成人1日量：1回1錠×1日2回 朝夕）",
+  "ingredients": [
+   {
+    "ja": "フェキソフェナジン塩酸塩",
+    "en": "Fexofenadine hydrochloride",
+    "amount": "120mg"
+   }
+  ],
+  "age_note": "成人（15歳以上）のみ。15歳未満は服用しないこと",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B00F437GKK",
+  "asin": "B00F437GKK",
+  "amazon_title": "【第2類医薬品】アレグラFX 28錠",
+  "price_jpy": 1555,
+  "pack": "28錠",
+  "price_checked": "2026-12-03",
+  "image_url": "https://m.media-amazon.com/images/I/81FG5M7g5lL._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "seller": "DREUドラッグストア (3rd party seller)",
+  "notes": "English name not verified from a maker English site/package; romanization given. PMDA page opened is the エスエス製薬 record; Hisamitsu's own PMDA URL (780069_J1201000287_08_01) returned an error so the Hisamitsu-labeled version was not directly opened (same product/ingredients per search listings; Amazon JAN 4987188166048 = Hisamitsu). drowsy=false: no driving restriction on label; 眠気 appears only in the list of side effects to consult about. Amazon 3rd-party price.",
+  "official_image_url": null,
+  "id": "allegra",
+  "age": "Not for under 15",
+  "basis_en": "Per 2 tablets (adult daily dose: 1 tablet, morning and evening)",
+  "maker_en": "Hisamitsu Pharmaceutical"
+ },
+ {
+  "ja": "イブクイック頭痛薬",
+  "en": "Eve Quick Headache Relief",
+  "en_official": false,
+  "maker": "エスエス製薬株式会社",
+  "kubun": "指定第2類医薬品",
+  "official_url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/170039_K0704000011_09_01",
+  "ingredients_basis": "2錠中（1回量2錠、1日3回まで、4時間以上あける）",
+  "ingredients": [
+   {
+    "ja": "イブプロフェン",
+    "en": "Ibuprofen",
+    "amount": "150mg"
+   },
+   {
+    "ja": "酸化マグネシウム",
+    "en": "Magnesium oxide",
+    "amount": "100mg"
+   },
+   {
+    "ja": "アリルイソプロピルアセチル尿素",
+    "en": "Allylisopropylacetylurea",
+    "amount": "60mg"
+   },
+   {
+    "ja": "無水カフェイン",
+    "en": "Caffeine (anhydrous)",
+    "amount": "80mg"
+   }
+  ],
+  "age_note": "成人（15歳以上）のみ。15歳未満は服用しないこと",
+  "drowsy": true,
+  "amazon_url": "https://www.amazon.co.jp/dp/B0D9XT4QXP",
+  "asin": "B0D9XT4QXP",
+  "amazon_title": "【指定第2類医薬品】イブクイック頭痛薬 84錠",
+  "price_jpy": 1629,
+  "pack": "84錠",
+  "price_checked": "2026-12-03",
+  "image_url": "https://m.media-amazon.com/images/I/510AZL65iZL._AC_SL1000_.jpg",
+  "image_source": "amazon",
+  "seller": "Amazon.co.jp",
+  "notes": "English name not verified from a maker English site/package; romanization given. Source: PMDA 添付文書 page (bracketed 第「２」類 = 指定第2類). Brand 'イブ(EVE)' on Amazon; 'Eve' is brand romanization, not verified as official English product name. Label: 運転操作をしない（眠気等）; avoid alcohol. Includes NSAID: caution in late pregnancy etc.",
+  "official_image_url": null,
+  "id": "evequick",
+  "age": "Not for under 15",
+  "basis_en": "Per 2 tablets (1 dose)",
+  "maker_en": "SS Pharmaceutical"
+ },
+ {
+  "ja": "ブスコパンA錠",
+  "en": "Buscopan A Tablets",
+  "en_official": false,
+  "maker": "エスエス製薬株式会社",
+  "kubun": "第2類医薬品",
+  "official_url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/170039_J0601002899_06_01",
+  "ingredients_basis": "1錠（1回量）中（1回1錠、1日3回まで、4時間以上あける）",
+  "ingredients": [
+   {
+    "ja": "ブチルスコポラミン臭化物",
+    "en": "Hyoscine butylbromide (butylscopolamine bromide)",
+    "amount": "10mg"
+   }
+  ],
+  "age_note": "成人（15歳以上）のみ。15歳未満は服用しないこと",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B00F4MC5M0",
+  "asin": "B00F4MC5M0",
+  "amazon_title": "【第2類医薬品】ブスコパンA錠 20錠",
+  "price_jpy": 915,
+  "pack": "20錠",
+  "price_checked": "2026-12-03",
+  "image_url": "https://m.media-amazon.com/images/I/61iSzCrdB-L._AC_SL1000_.jpg",
+  "image_source": "amazon",
+  "seller": "Amazon.co.jp",
+  "notes": "English name not verified from a maker English site/package; romanization given. Source: PMDA 添付文書 page. Label restricts driving for blurred vision/glare, not drowsiness (no 眠気 wording found) -> drowsy=false. 'Buscopan' is Sanofi's international brand name, but no maker English page was opened for this OTC product.",
+  "official_image_url": null,
+  "id": "buscopan",
+  "age": "Not for under 15",
+  "basis_en": "Per 1 tablet (1 dose)",
+  "maker_en": "SS Pharmaceutical"
+ },
+ {
+  "ja": "太田胃散S",
+  "en": "Ohta's Isan S",
+  "en_official": false,
+  "maker": "株式会社太田胃散",
+  "kubun": "第2類医薬品",
+  "official_url": "https://ohta-isan.co.jp/product/medicine/ohtaisan-s/",
+  "ingredients_basis": "1日服用量（3.9g）中（1回1.3g×3回）",
+  "ingredients": [
+   {
+    "ja": "ケイヒ",
+    "en": "Cinnamon bark (Cinnamomi Cortex)",
+    "amount": "276mg"
+   },
+   {
+    "ja": "ウイキョウ",
+    "en": "Fennel (Foeniculi Fructus)",
+    "amount": "72mg"
+   },
+   {
+    "ja": "ニクズク",
+    "en": "Nutmeg (Myristicae Semen)",
+    "amount": "60mg"
+   },
+   {
+    "ja": "チョウジ",
+    "en": "Clove (Caryophylli Flos)",
+    "amount": "36mg"
+   },
+   {
+    "ja": "チンピ",
+    "en": "Citrus unshiu peel (Aurantii Nobilis Pericarpium)",
+    "amount": "66mg"
+   },
+   {
+    "ja": "ゲンチアナ",
+    "en": "Gentian (Gentianae Radix)",
+    "amount": "45mg"
+   },
+   {
+    "ja": "ニガキ末",
+    "en": "Quassia (Picrasma wood) powder",
+    "amount": "45mg"
+   },
+   {
+    "ja": "炭酸水素ナトリウム",
+    "en": "Sodium bicarbonate",
+    "amount": "1,875mg"
+   },
+   {
+    "ja": "沈降炭酸カルシウム",
+    "en": "Precipitated calcium carbonate",
+    "amount": "980mg"
+   },
+   {
+    "ja": "合成ヒドロタルサイト",
+    "en": "Synthetic hydrotalcite",
+    "amount": "300mg"
+   },
+   {
+    "ja": "ビオヂアスターゼ",
+    "en": "Biodiastase (digestive enzyme, diastase)",
+    "amount": "135mg"
+   }
+  ],
+  "age_note": "成人(15歳以上)1回1.3g 1日3回／8〜14歳 1回0.65g／8歳未満は服用しないこと。添付文書: 透析療法を受けている人は服用しないこと、長期連用しないこと。",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B0FDVXVJD9",
+  "asin": "B0FDVXVJD9",
+  "amazon_title": "【第2類医薬品】太田胃散S 80g",
+  "price_jpy": 829,
+  "pack": "80g",
+  "seller": "Amazon.co.jp",
+  "image_url": "https://m.media-amazon.com/images/I/61ftKyKQRKL._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "notes": "OFFICIAL SITE (ohta-isan.co.jp) as fetched 2026-12-03: 製品紹介の医薬品一覧に「太田胃散S」「太田胃散＜分包＞S」「太田胃散A」等が並び、旧「太田胃散」は「製造終了」の見出しの下に別掲。旧品ページ https://ohta-isan.co.jp/product/medicine/ohtaisan/ の原文「2025年9月をもって製造を終了いたしました」(第2類医薬品・散剤・内容量75g/140g/210g)。太田胃散Sページ https://ohta-isan.co.jp/product/medicine/ohtaisan-s/ の原文「2025年9月をもって太田胃散は太田胃散Sになりました」(内容量80g/150g、希望小売価格924円/1,639円税込)。ページに書かれているのはここまで。処方の違いは両ページの成分表の比較: 旧品は1回1.3g中に制酸剤4種(炭酸水素ナトリウム625mg・沈降炭酸カルシウム133mg・炭酸マグネシウム26mg・合成ケイ酸アルミニウム273.4mg)、Sは3種(合成ヒドロタルサイトを含む)。成分・年齢・区分はS添付文書(https://ohta-isan.co.jp/document/太田胃散S添付文書.pdf、画像PDFを目視)とページ表で確認。英語公式名は見つからず(英語ページ404)。Amazonに旧「太田胃散 75g」(B00110TYBO)もまだ出品あり(1,561円)だが本件はSを採用。眠気の記載は添付文書になし。",
+  "price_checked": "2026-12-03",
+  "id": "ohta",
+  "age": "Not for under 8",
+  "basis_en": "Per 3.9 g (adult daily dose: 1.3 g, 3 times a day)",
+  "maker_en": "Ohta Isan"
+ },
+ {
+  "ja": "ストッパ下痢止めEX",
+  "en": "Stoppa Diarrhea Relief EX",
+  "en_official": false,
+  "maker": "ライオン株式会社",
+  "kubun": "第2類医薬品",
+  "official_url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/840001_J1201000286_03_01",
+  "ingredients_basis": "1錠中",
+  "ingredients": [
+   {
+    "ja": "ロートエキス3倍散（ロートエキス20mg）",
+    "en": "Scopolia extract triturate (3x) (equivalent to 20mg Scopolia extract)",
+    "amount": "60mg"
+   },
+   {
+    "ja": "タンニン酸ベルベリン",
+    "en": "Berberine tannate",
+    "amount": "100mg"
+   }
+  ],
+  "age_note": "成人(15歳以上)1回1錠、1日3回まで、4時間以上あける。15歳未満は服用しないこと。授乳中は服用を避ける。緑内障・心臓病・排尿困難の人は要相談。",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B00F4LYQ8W",
+  "asin": "B00F4LYQ8W",
+  "amazon_title": "【第2類医薬品】ストッパ下痢止めEX 12錠",
+  "price_jpy": 675,
+  "pack": "12錠",
+  "seller": "Amazon.co.jp",
+  "image_url": "https://m.media-amazon.com/images/I/61rEkWvQ6tL._AC_SL1200_.jpg",
+  "image_source": "amazon",
+  "notes": "水なしで口で溶かすEXPRESS錠（グレープフルーツ味）。「眠くなる成分を含まない」と記載あるが、ロートエキスにより目のかすみ・まぶしさが出うるため服用後の乗物・機械の運転操作は禁止。同名で小中学生用(B00F4LYSTE)と、ストッパエル(水で飲む別剤形)があるので取り違え注意。official_urlはPMDA添付文書情報（ライオン公式ページは未確認）。メーカー英語名は未確認。",
+  "price_checked": "2026-12-03",
+  "id": "stoppa",
+  "age": "Not for under 15",
+  "basis_en": "Per 1 tablet (1 dose)",
+  "maker_en": "Lion"
+ },
+ {
+  "ja": "正露丸",
+  "en": "Seirogan",
+  "en_official": true,
+  "maker": "大幸薬品株式会社 (Taiko Pharmaceutical Co., Ltd.)",
+  "kubun": "第2類医薬品",
+  "official_url": "https://www.seirogan.co.jp/seirogan/products/seirogan/",
+  "ingredients_basis": "9粒中（成人の1日最大服用量、1回3粒×3回）",
+  "ingredients": [
+   {
+    "ja": "日局 木クレオソート",
+    "en": "Wood creosote (JP)",
+    "amount": "400mg"
+   },
+   {
+    "ja": "日局 アセンヤク末",
+    "en": "Powdered gambir (JP)",
+    "amount": "200mg"
+   },
+   {
+    "ja": "日局 オウバク末",
+    "en": "Powdered phellodendron bark (JP)",
+    "amount": "300mg"
+   },
+   {
+    "ja": "日局 カンゾウ末",
+    "en": "Powdered glycyrrhiza (JP)",
+    "amount": "150mg"
+   },
+   {
+    "ja": "チンピ末",
+    "en": "Powdered citrus unshiu peel",
+    "amount": "300mg"
+   }
+  ],
+  "age_note": "成人(15歳以上)3粒／11〜14歳2粒／8〜10歳1.5粒／5〜7歳1粒（各1日3回、食後30分以内）／5歳未満は服用しないこと。妊婦・授乳中・高齢者・肝腎疾患のある人は要相談。",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B0DKML9WBS",
+  "asin": "B0DKML9WBS",
+  "amazon_title": "【第2類医薬品】正露丸 200粒",
+  "price_jpy": 1901,
+  "pack": "200粒",
+  "seller": "ウエルシアドットコム（出荷元/販売元）",
+  "image_url": "https://m.media-amazon.com/images/I/816PZYvUn7L._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "notes": "英語公式名: 大幸薬品の英語サイト https://www.seirogan.co.jp/en/products/seirogan/index.html が「Seirogan」(Class 2 OTC drug)と表記。成分はPMDA添付文書(正露丸 J0601003042_05)と公式JPページで一致。英語名の生薬名は公式英語ページ記載(Powdered Gambir等)に基づく。公式画像(確認済みHTTP200): https://www.seirogan.co.jp/asset/images/product/product_seirogan_l.jpg 。眠気の記載なし。注意: 正露丸クイックC・セイロガン糖衣Aは別製品。公式の内容量は100/200/400粒。出品者はAmazon直販ではなく第三者(ウエルシア)。",
+  "price_checked": "2026-12-03",
+  "id": "seirogan",
+  "age": "Not for under 5",
+  "basis_en": "Per 9 pills (adult daily maximum: 3 pills, 3 times a day)",
+  "maker_en": "Taiko Pharmaceutical"
+ },
+ {
+  "ja": "新ビオフェルミンS錠",
+  "en": "New Biofermin S Tablets",
+  "en_official": false,
+  "maker": "ビオフェルミン製薬株式会社（販売: 大正製薬株式会社）",
+  "kubun": "指定医薬部外品",
+  "official_url": "https://brand.taisho.co.jp/biofermin/product/s/",
+  "ingredients_basis": "9錠中（15歳以上の1日量、1回3錠×3回）",
+  "ingredients": [
+   {
+    "ja": "コンク・ビフィズス菌末",
+    "en": "Concentrated Bifidobacterium powder (bifidobacteria)",
+    "amount": "18mg"
+   },
+   {
+    "ja": "コンク・フェーカリス菌末",
+    "en": "Concentrated Enterococcus faecalis powder (Streptococcus faecalis)",
+    "amount": "18mg"
+   },
+   {
+    "ja": "コンク・アシドフィルス菌末",
+    "en": "Concentrated Lactobacillus acidophilus powder",
+    "amount": "18mg"
+   }
+  ],
+  "age_note": "15歳以上1回3錠 1日3回（食後）／5〜14歳1回2錠 1日3回／5歳未満は服用しないこと。",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B0765RHQQC",
+  "asin": "B0765RHQQC",
+  "amazon_title": "【指定医薬部外品】新ビオフェルミンS錠 130錠 14日分 大正製薬 整腸剤 [乳酸菌/ビフィズス菌/フェーカリス菌/アシドフィルス菌 配合] 腸内フローラ改善 便秘や軟便に",
+  "price_jpy": 833,
+  "pack": "130錠",
+  "seller": "Amazon.co.jp",
+  "image_url": "https://m.media-amazon.com/images/I/71jpQ8BWRvL._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "notes": "成分・用法はPMDA添付文書情報(https://www.pmda.go.jp/PmdaSearch/otcDetail/650006_J0601002475_12_01)で確認、公式ブランドページ https://brand.taisho.co.jp/biofermin/product/s/ に「成分（9錠中）」の表あり(日本語)。PMDAのリスク区分欄は「なし」、医薬品区分は「指定医薬部外品」。英語公式名は確認できず(en_official=false)。菌名の英語はPMDAのカタカナ名からの標準名への置換であり公式英語表記ではない。眠気の記載なし。大容量(350/540/550錠)もあり。『新ビオフェルミンSプラス』は別製品。",
+  "price_checked": "2026-12-03",
+  "id": "biofermin",
+  "age": "Not for under 5",
+  "basis_en": "Per 9 tablets (adult daily dose: 3 tablets, 3 times a day)",
+  "maker_en": "Biofermin Pharmaceutical / Taisho"
+ },
+ {
+  "ja": "パブロンゴールドA〈錠〉",
+  "en": "Pabron Gold A Tablets",
+  "en_official": false,
+  "maker": "大正製薬株式会社",
+  "kubun": "指定第2類医薬品",
+  "official_url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/400059_K1506000007_07_01",
+  "ingredients_basis": "3錠中（成人1回量、1日3回）",
+  "ingredients": [
+   {
+    "ja": "グアイフェネシン",
+    "en": "Guaifenesin",
+    "amount": "60mg"
+   },
+   {
+    "ja": "ジヒドロコデインリン酸塩",
+    "en": "Dihydrocodeine phosphate",
+    "amount": "8mg"
+   },
+   {
+    "ja": "dl-メチルエフェドリン塩酸塩",
+    "en": "dl-Methylephedrine hydrochloride",
+    "amount": "20mg"
+   },
+   {
+    "ja": "アセトアミノフェン",
+    "en": "Acetaminophen",
+    "amount": "300mg"
+   },
+   {
+    "ja": "クロルフェニラミンマレイン酸塩",
+    "en": "Chlorpheniramine maleate",
+    "amount": "2.5mg"
+   },
+   {
+    "ja": "無水カフェイン",
+    "en": "Caffeine anhydrous",
+    "amount": "25mg"
+   },
+   {
+    "ja": "リボフラビン",
+    "en": "Riboflavin (vitamin B2)",
+    "amount": "4mg"
+   }
+  ],
+  "age_note": "15歳以上1回3錠／12〜14歳1回2錠（各1日3回、食後30分以内）／12歳未満は服用しないこと。授乳中は服用しない・避ける。服用前後の飲酒禁止。",
+  "drowsy": true,
+  "amazon_url": "https://www.amazon.co.jp/dp/B010D3AYVS",
+  "asin": "B010D3AYVS",
+  "amazon_title": "【指定第2類医薬品】パブロンゴールドA<錠> 210錠",
+  "price_jpy": 2198,
+  "pack": "210錠",
+  "seller": "AZ薬品",
+  "image_url": "https://m.media-amazon.com/images/I/61+nQi1nzqL._AC_SL1100_.jpg",
+  "image_source": "amazon",
+  "notes": "PMDA添付文書情報で確認(大正製薬公式 https://brand.taisho.co.jp/pabron/ はトップのみ取得、錠の製品ページURLは未特定)。「服用後、乗物又は機械類の運転操作をしないでください（眠気等があらわれることがあります）」と記載。ジヒドロコデイン（麻薬性鎮咳成分）を含む。日本の指定第2類医薬品は薬剤師・登録販売者の説明対象。英語公式名は確認できず。出品者は第三者(AZ薬品)。130錠(B010D2ZL5I)もあり。",
+  "price_checked": "2026-12-03",
+  "id": "pabrongold",
+  "age": "Not for under 12",
+  "basis_en": "Per 3 tablets (1 dose)",
+  "maker_en": "Taisho Pharmaceutical"
+ },
+ {
+  "ja": "ツムラ漢方葛根湯エキス顆粒A",
+  "en": "Tsumura Kampo Kakkonto Extract Granules A",
+  "en_official": false,
+  "maker": "株式会社ツムラ",
+  "kubun": "第2類医薬品",
+  "official_url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/460026_J1401000263_04_01",
+  "ingredients_basis": "2包(5g)中（1包2.5g、成人1回1包を1日2回）",
+  "ingredients": [
+   {
+    "ja": "葛根湯エキス(2/3量)",
+    "en": "Kakkonto extract (2/3 of the crude-drug amount below)",
+    "amount": "2.5g"
+   },
+   {
+    "ja": "カッコン",
+    "en": "Pueraria root (Puerariae Radix)",
+    "amount": "2.68g"
+   },
+   {
+    "ja": "タイソウ",
+    "en": "Jujube (Zizyphi Fructus)",
+    "amount": "2.01g"
+   },
+   {
+    "ja": "マオウ",
+    "en": "Ephedra herb (Ephedrae Herba)",
+    "amount": "2.01g"
+   },
+   {
+    "ja": "カンゾウ",
+    "en": "Glycyrrhiza (Glycyrrhizae Radix)",
+    "amount": "1.34g"
+   },
+   {
+    "ja": "ケイヒ",
+    "en": "Cinnamon bark (Cinnamomi Cortex)",
+    "amount": "1.34g"
+   },
+   {
+    "ja": "シャクヤク",
+    "en": "Peony root (Paeoniae Radix)",
+    "amount": "1.34g"
+   },
+   {
+    "ja": "ショウキョウ",
+    "en": "Ginger (Zingiberis Rhizoma)",
+    "amount": "1.34g"
+   }
+  ],
+  "age_note": "成人(15歳以上)1包 1日2回（食前）／7〜14歳2/3包／4〜6歳1/2包／2〜3歳1/3包／2歳未満は服用しないこと。効能: 体力中等度以上の感冒の初期（汗をかいていないもの）、鼻かぜ、頭痛、肩こり等。",
+  "drowsy": false,
+  "amazon_url": "https://www.amazon.co.jp/dp/B07B7RNMXB",
+  "asin": "B07B7RNMXB",
+  "amazon_title": "【第2類医薬品】ツムラ漢方葛根湯エキス顆粒A 20包",
+  "price_jpy": 1210,
+  "pack": "20包",
+  "seller": "横浜サカイヤ薬局堂追浜駅前店ＥＣ事業部（出荷元/販売元）",
+  "image_url": "https://m.media-amazon.com/images/I/81lZ8-ZPxvL._AC_SL1500_.jpg",
+  "image_source": "amazon",
+  "notes": "PMDA添付文書情報で確認(ツムラ公式 https://www.tsumura.co.jp/ はトップのみ、製品ページURLは未特定)。生薬内訳の3行目以降は成分表の「内訳」欄(カッコン2.68g,タイソウ・マオウ各2.01g,カンゾウ・ケイヒ・シャクヤク・ショウキョウ各1.34g)を展開したもので、エキス2.5gの原料生薬量。マオウ(エフェドリン含有)を含み、高血圧・心臓病・甲状腺機能障害・排尿困難のある人は要相談、カンゾウ含有で偽アルドステロン症の注意あり。眠気の記載なし。英語公式名は確認できず。Amazon出品者は第三者薬局、発送13〜14日と表示。他の定番はクラシエ葛根湯エキス顆粒S 30包(B00F4MGKUI)。",
+  "price_checked": "2026-12-03",
+  "id": "kakkonto",
+  "age": "Not for under 2",
+  "basis_en": "Per 2 sachets, 5 g (adult daily dose: 1 sachet, twice a day)",
+  "maker_en": "Tsumura"
+ }
+]
