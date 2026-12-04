@@ -90,11 +90,11 @@ document.addEventListener('click',e=>{
   if(x=g('med'))return pop(x.dataset.med);
   if(g('pclose')||e.target===$('#pop'))return closePop();
   if(g('sosheet'))return sheet();
-  if(x=g('tab'))return go(x.dataset.tab);
+  if(x=g('sym')){const id=x.dataset.sym;if(x.hasAttribute('data-push'))return go(tab,id,true);sym=sym===id?null:id;render();
+    if(sym)requestAnimationFrame(()=>{const el=document.querySelector('#main .out, #main .acc .o');el&&el.scrollIntoView({block:'nearest',behavior:'smooth'})})}
   if(g('back'))return go(tab);
   if(x=g('shelf'))return setShelf(x.dataset.shelf);
-  if(x=g('sym')){const id=x.dataset.sym;if(x.hasAttribute('data-push'))return go(tab,id,true);sym=sym===id?null:id;render();
-    if(sym)requestAnimationFrame(()=>$('#main .out, #main .acc .o')?.scrollIntoView({block:'nearest',behavior:'smooth'}))}
+  if(x=g('tab')){if(x.closest('#tb'))return go(x.dataset.tab)}
 });
 $('#pop').addEventListener('cancel',e=>{e.preventDefault();closePop()});
 render();
