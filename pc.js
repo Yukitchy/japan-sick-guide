@@ -53,11 +53,11 @@ $('#lg').innerHTML=LOGO;$('#sr').insertAdjacentHTML('afterbegin',SEARCH);
 const G={phrases:['02','At the counter','Point at a phrase, or read it out.','pharmacist'],doctor:['03','Pharmacy or doctor?','Signs that medicine is not enough.','doctor'],emergency:['04','Emergency','Free numbers. Call from any phone.','ambulance']};
 let cur='fever',m=null,q='';
 function left(){
-  $('#l1').innerHTML=H.symptoms.map(s=>`<li><button class="it${q.trim()&&!hit(s,q)?' dim':''}" data-go="${s.id}" aria-current="${cur===s.id}">${ill(s.id,30)}${esc(s.en)}<span class="ja">${esc(s.ja)}</span></button></li>`).join('');
+  $('#l1').innerHTML=H.symptoms.map(s=>`<li><button class="it${q.trim()&&!hit(s,q)?' dim':''}" data-go="${s.id}" aria-current="${cur===s.id}">${ill(s.id,30)}${esc(s.en)}</button></li>`).join('');
   $('#l2').innerHTML=Object.entries(G).map(([k,[n,t]])=>`<li><button class="it${k==='emergency'?' red':''}" data-go="${k}" aria-current="${cur===k}"><span class="n">${n}</span>${t}</button></li>`).join('')}
 function render(){left();const s=sym(cur);
   if(s){document.body.style.gridTemplateColumns='';$('#c2').hidden=false;
-    $('#c2').innerHTML=`<div class="head"><div><h1>01 Find your medicine</h1><h2>${esc(s.en)}<span class="ja">${esc(s.ja)}</span></h2></div>${ill(s.id,96)}</div>
+    $('#c2').innerHTML=`<div class="head"><div><h1>01 Find your medicine</h1><h2>${esc(s.en)}</h2></div>${ill(s.id,96)}</div>
     <ul class="meds">${s.meds.map(x=>`<li>${medRow(x).replace('<button','<button aria-current="'+(m===x.id)+'"')}</li>`).join('')}</ul>${seeHTML(s)}`;
     $('#c3').innerHTML=m?detailHTML(m,{close:false}):`<div class="empty"><img class="il" src="img/pharmacy.webp" alt="" width="160" height="146"><p>Click a medicine to see<br>ingredients, price and where to buy.</p></div>`;
   }else{document.body.style.gridTemplateColumns='272px 1fr';$('#c2').hidden=true;

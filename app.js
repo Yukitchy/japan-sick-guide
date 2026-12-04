@@ -25,17 +25,17 @@ const medsOf=s=>`<ul class="meds">${s.meds.map(m=>`<li>${row(m)}</li>`).join('')
 
 const B={
   // 症状4×2の絵タイル＋下に選んだ症状の薬
-  symGrid:()=>`<ul class="sg">${H.symptoms.map(s=>`<li><button data-sym="${s.id}" aria-pressed="${s.id===sym}">${pic(s.id,40)}<span class="en">${esc(s.en)}</span><span class="ja">${esc(s.ja)}</span></button></li>`).join('')}</ul>
+  symGrid:()=>`<ul class="sg">${H.symptoms.map(s=>`<li><button data-sym="${s.id}" aria-pressed="${s.id===sym}">${pic(s.id,40)}<span class="en">${esc(s.en)}</span></button></li>`).join('')}</ul>
     <div class="out">${S()?medsOf(S()):'<p class="hint">Tap a symptom to see medicines.</p>'}</div>`,
   // 症状を横スクロール1行＋薬
   symChips:()=>`<ul class="chips row">${H.symptoms.map(s=>`<li><button class="chip" data-sym="${s.id}" aria-pressed="${s.id===sym}">${pic(s.id)}${esc(s.en)} <span class="ja">${esc(s.ja)}</span></button></li>`).join('')}</ul>
     <div class="out">${S()?`<h2 class="lab">${esc(S().en)} <span class="ja">${esc(S().ja)}</span></h2>${medsOf(S())}`:'<p class="hint">Swipe and tap a symptom.</p>'}</div>`,
   // 症状の大タイル2×4。タップで薬の画面へ進む（戻るあり）
   symTiles:()=>push&&S()?`<button class="back" data-back>${svg('back')}All symptoms</button>
-      <div class="ph-h">${pic(S().id,56)}<div><h2>${esc(S().en)}</h2><p class="ja">${esc(S().ja)}</p></div></div>${medsOf(S())}`
-    :`<ul class="st">${H.symptoms.map(s=>`<li><button data-sym="${s.id}" data-push>${pic(s.id,64)}<span class="en">${esc(s.en)}</span><span class="ja">${esc(s.ja)}</span></button></li>`).join('')}</ul>`,
+      <div class="ph-h">${pic(S().id,56)}<div><h2>${esc(S().en)}</h2></div></div>${medsOf(S())}`
+    :`<ul class="st">${H.symptoms.map(s=>`<li><button data-sym="${s.id}" data-push>${pic(s.id,64)}<span class="en">${esc(s.en)}</span></button></li>`).join('')}</ul>`,
   // 8行の開閉リスト。開くのは1つだけ
-  symAcc:()=>`<ul class="acc">${H.symptoms.map(s=>{const o=s.id===sym;return `<li class="${o?'o':''}"><button data-sym="${s.id}" aria-expanded="${o}">${pic(s.id)}<span class="en">${esc(s.en)}</span><span class="ja">${esc(s.ja)}</span><span class="n">${s.meds.length}</span>${CHEV}</button>${o?`<div class="in"><ul class="mrow">${s.meds.map(m=>{const d=med(m.id);return `<li><button data-med="${m.id}">${d.img?`<img src="${esc(d.img)}" alt="" width="64" height="64">`:''}<span class="ja">${esc(d.ja)}</span></button></li>`}).join('')}</ul><p class="see"><b>See a doctor if</b>${esc(s.see)}</p></div>`:''}</li>`}).join('')}</ul>`,
+  symAcc:()=>`<ul class="acc">${H.symptoms.map(s=>{const o=s.id===sym;return `<li class="${o?'o':''}"><button data-sym="${s.id}" aria-expanded="${o}">${pic(s.id)}<span class="en">${esc(s.en)}</span><span class="n">${s.meds.length}</span>${CHEV}</button>${o?`<div class="in"><ul class="mrow">${s.meds.map(m=>{const d=med(m.id);return `<li><button data-med="${m.id}">${d.img?`<img src="${esc(d.img)}" alt="" width="64" height="64">`:''}<span class="ja">${esc(d.ja)}</span></button></li>`}).join('')}</ul><p class="see"><b>See a doctor if</b>${esc(s.see)}</p></div>`:''}</li>`}).join('')}</ul>`,
   // 18品の棚。症状で絞り込む
   shelf:()=>{const ids=shelfSym==='all'?[...new Set(H.symptoms.flatMap(s=>s.meds.map(m=>m.id)))]:H.symptoms.find(s=>s.id===shelfSym).meds.map(m=>m.id);
     const s=H.symptoms.find(x=>x.id===shelfSym);
