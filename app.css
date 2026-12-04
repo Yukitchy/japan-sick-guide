@@ -149,6 +149,8 @@ section.ch>.lab{margin-bottom:10px}
 .top .bname{font-weight:800;font-size:15px;line-height:1.15;white-space:nowrap}
 .top .bname small{display:block;font-size:9.5px;font-weight:600;letter-spacing:.08em;color:var(--sub);margin-top:2px}
 .top .tpill{margin-left:auto;background:#EAF4EF;color:var(--acc);font-weight:700;font-size:13px;padding:7px 11px;border-radius:999px;white-space:nowrap}
+.top .help{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font-size:16px;font-weight:800;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.pc .ab{font-size:15px;line-height:1.55;margin:0 0 10px}
 main{flex:1;overflow:auto;padding:10px var(--m) 14px;overscroll-behavior:contain}
 .hint{border-top:0;padding:12px 0}
 .ic{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}

@@ -54,7 +54,7 @@ const B={
 
 function render(){
   const t=V.tabs.find(x=>x.id===tab);
-  $('#top').innerHTML=`<img class="brand" src="img/sgj-touch-6-180.png" alt="" width="54" height="54"><div class="bname">Sick Guide Japan<small>FEELING SICK IN JAPAN?</small></div><span class="tpill">${esc(t.title||t.label)}</span>`;
+  $('#top').innerHTML=`<img class="brand" src="img/sgj-touch-6-180.png" alt="" width="54" height="54"><div class="bname">Sick Guide Japan<small>FEELING SICK IN JAPAN?</small></div><span class="tpill">${esc(t.title||t.label)}</span><button class="help" data-about aria-label="About this site">?</button>`;
   $('#main').innerHTML=t.blocks.map(b=>Array.isArray(b)?B[b[0]](b[1]):B[b]()).join('');
   $('#tb').innerHTML=V.tabs.map(x=>`<button data-tab="${x.id}" class="${x.cls||''}" aria-current="${x.id===tab?'page':'false'}">${svg(x.icon)}<span>${esc(x.label)}</span></button>`).join('');
   document.body.dataset.tab=tab;
@@ -77,6 +77,15 @@ function pop(id){
   <p class="disc">${esc(H.disclaimer)}</p></div>`;
   $('#pop').showModal();$('#pop').scrollTop=0;
 }
+function aboutPop(){
+  $('#pc').innerHTML=`<div class="pc stag"><div class="grab"></div>
+  <h2 tabindex="-1" autofocus>About Sick Guide Japan</h2>
+  <p class="ab">Feeling sick in Japan? Pick what hurts, and this site shows you over-the-counter medicines you can buy at a Japanese pharmacy \u2014 with ingredients, prices, and the Japanese words to show the pharmacist.</p>
+  <p class="ab">It also helps you tell when a pharmacy is not enough and a doctor is the better call. In an emergency, call <b>119</b>.</p>
+  <p class="disc">${esc(H.disclaimer)}</p>
+  <div class="links"><button class="close" data-pclose style="margin:0 auto">Close</button></div></div>`;
+  $('#pop').showModal();$('#pop').scrollTop=0;
+}
 function sheet(){ // 案2の右上SOS：緊急連絡先だけのシート
   $('#pc').innerHTML=`<div class="pc stag"><div class="grab"></div><h2 class="lab sos-lab" tabindex="-1" autofocus>Emergency</h2>${B.contacts()}<button class="close" data-pclose style="display:block;margin:8px auto 0">Close</button></div>`;
   $('#pop').showModal();
@@ -90,6 +99,7 @@ document.addEventListener('click',e=>{
   if(x=g('med'))return pop(x.dataset.med);
   if(g('pclose')||e.target===$('#pop'))return closePop();
   if(g('sosheet'))return sheet();
+  if(g('about'))return aboutPop();
   if(x=g('sym')){const id=x.dataset.sym;if(x.hasAttribute('data-push'))return go(tab,id,true);sym=sym===id?null:id;render();
     if(sym)requestAnimationFrame(()=>{const el=document.querySelector('#main .out, #main .acc .o');el&&el.scrollIntoView({block:'nearest',behavior:'smooth'})})}
   if(g('back'))return go(tab);
