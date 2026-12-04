@@ -54,7 +54,7 @@ const B={
 
 function render(){
   const t=V.tabs.find(x=>x.id===tab);
-  $('#top').innerHTML=`<h1>${esc(t.title||t.label)}</h1>${V.sosTop?'<button class="sos-top" data-sosheet>SOS</button>':''}`;
+  $('#top').innerHTML=`<img class="brand" src="img/sgj-touch-6-180.png" alt="" width="54" height="54"><div class="bname">Sick Guide Japan<small>FEELING SICK IN JAPAN?</small></div><span class="tpill">${esc(t.title||t.label)}</span>`;
   $('#main').innerHTML=t.blocks.map(b=>Array.isArray(b)?B[b[0]](b[1]):B[b]()).join('');
   $('#tb').innerHTML=V.tabs.map(x=>`<button data-tab="${x.id}" class="${x.cls||''}" aria-current="${x.id===tab?'page':'false'}">${svg(x.icon)}<span>${esc(x.label)}</span></button>`).join('');
   document.body.dataset.tab=tab;
