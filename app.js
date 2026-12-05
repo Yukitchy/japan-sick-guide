@@ -1,5 +1,5 @@
 // スマホ表示（1023px以下）= 見比べボード mina-jsg-tabbar-01 案3「症状を押して進む」をそのまま移植（2026-12-04 決定）
-window.V={"tabs": [{"id": "med", "label": "Symptoms", "icon": "med", "blocks": ["symTiles"], "title": "What hurts?", "cls": ""}, {"id": "ph", "label": "Counter", "icon": "talk", "blocks": ["phrases", "xl"], "title": "At the counter", "cls": ""}, {"id": "doc", "label": "Doctor?", "icon": "doc", "blocks": ["tiers"], "title": "Pharmacy or doctor?", "cls": ""}, {"id": "sos", "label": "119", "icon": "sos", "blocks": ["contacts", "gap", "disc"], "title": "Emergency", "cls": "red"}]};
+window.V={"tabs": [{"id": "med", "label": "Symptoms", "icon": "med", "blocks": ["symTiles"], "title": "What hurts?", "cls": ""}, {"id": "ph", "label": "Counter", "icon": "talk", "blocks": ["phrases", "xl"], "title": "At the counter", "cls": ""}, {"id": "doc", "label": "Doctor?", "icon": "doc", "blocks": ["tiers"], "title": "Pharmacy or doctor?", "cls": ""}, {"id": "map", "label": "Map", "icon": "pin", "blocks": ["hmap"], "title": "Doctor map", "cls": ""}, {"id": "sos", "label": "119", "icon": "sos", "blocks": ["contacts", "gap", "disc"], "title": "Emergency", "cls": "red"}]};
 // 5案共通エンジン。各案の index.html は window.V（タブ構成と症状の見せ方）だけを持つ
 const H=window.HELP,M=window.MEDS,V=window.V,$=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -11,6 +11,7 @@ const IC={ // 線幅1.75・角丸で統一
   talk:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/>',
   doc:'<path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/><path d="M12 10v5M9.5 12.5h5"/>',
   sos:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/>',
+  pin:'<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>',
   info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
   shelf:'<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
   back:'<path d="M15 5l-7 7 7 7"/>'};
@@ -50,6 +51,7 @@ const B={
   about:()=>`<p class="disc big">${esc(H.disclaimer)}</p><p class="disc">Medicine names, ingredients and prices were checked against maker pages and Amazon.co.jp on the date shown in each card. Products and prices change. Items marked “not verified” could not be confirmed.</p>
     <p class="credit">Illustrations: <a href="https://www.irasutoya.com/" rel="noopener">いらすとや (irasutoya.com)</a> · Medicine photos: Amazon.co.jp product pages</p>`,
   xl:()=>window.XLCARD,
+  hmap:()=>'<div id="hm"></div>',
   gap:()=>'<div class="gap"></div>',
   lab:t=>`<h2 class="lab sec">${esc(t)}</h2>`};
 
@@ -59,6 +61,7 @@ function render(){
   $('#main').innerHTML=t.blocks.map(b=>Array.isArray(b)?B[b[0]](b[1]):B[b]()).join('');
   $('#tb').innerHTML=V.tabs.map(x=>`<button data-tab="${x.id}" class="${x.cls||''}" aria-current="${x.id===tab?'page':'false'}">${svg(x.icon)}<span>${esc(x.label)}</span></button>`).join('');
   document.body.dataset.tab=tab;
+  if(tab==='map')HMAP.mount($('#hm'));
 }
 function go(t,s=null,p=false){tab=t;sym=s;push=p;render();$('#main').scrollTop=0}
 window.go=go;window.setShelf=k=>{shelfSym=k;render()};

@@ -50,7 +50,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('DOMContentLoaded',()=>{$('#pop')?.addEventListener('cancel',e=>{e.preventDefault();closePop()})});
 $('#lg').innerHTML=LOGO;$('#sr').insertAdjacentHTML('afterbegin',SEARCH);
-const G={phrases:['02','At the counter','Point at a phrase, or read it out.','pharmacist'],doctor:['03','Pharmacy or doctor?','Signs that medicine is not enough.','doctor'],emergency:['04','Emergency','Free numbers. Call from any phone.','ambulance']};
+const G={phrases:['02','At the counter','Point at a phrase, or read it out.','pharmacist'],doctor:['03','Pharmacy or doctor?','Signs that medicine is not enough.','doctor'],map:['04','English-speaking doctors'],emergency:['05','Emergency','Free numbers. Call from any phone.','ambulance']};
 let cur='fever',m=null,q='';
 function left(){
   $('#l1').innerHTML=H.symptoms.map(s=>`<li><button class="it${q.trim()&&!hit(s,q)?' dim':''}" data-go="${s.id}" aria-current="${cur===s.id}">${ill(s.id,30)}${esc(s.en)}</button></li>`).join('');
@@ -60,6 +60,8 @@ function render(){left();const s=sym(cur);
     $('#c2').innerHTML=`<div class="head"><div><h1>01 Find your medicine</h1><h2>${esc(s.en)}</h2></div>${ill(s.id,96)}</div>
     <ul class="meds">${s.meds.map(x=>`<li>${medRow(x).replace('<button','<button aria-current="'+(m===x.id)+'"')}</li>`).join('')}</ul>${seeHTML(s)}`;
     $('#c3').innerHTML=m?detailHTML(m,{close:false}):`<div class="empty"><img class="il" src="img/pharmacy.webp" alt="" width="160" height="146"><p>Click a medicine to see<br>ingredients, price and where to buy.</p></div>`;
+  }else if(cur==='map'){document.body.style.gridTemplateColumns='272px 1fr';$('#c2').hidden=true;
+    if(!$('#c3 .hm'))HMAP.mount($('#c3'));
   }else{document.body.style.gridTemplateColumns='272px 1fr';$('#c2').hidden=true;
     const [n,t,sub,img]=cur==='about'?['','About this guide','',null]:G[cur];
     const body={phrases:`<div>${phrasesHTML()}</div>${window.XLCARD}`,doctor:`<div class="tiers">${tiersHTML()}</div>`,emergency:`<div class="cts">${contactsHTML()}</div>`,about:discHTML()}[cur];
