@@ -257,3 +257,13 @@ nav.tb .big[aria-current=page]::before{display:none}
 .mrow button{padding:4px 4px 6px;gap:2px}.acc .in{padding-bottom:6px}
 .sos-lab:focus{outline:0}
 .acc>li>button{min-height:43px}
+/* 翻訳リンクカード（ボード mina-jsg-xlate-card-01 案1） */
+.xl textarea{display:block;width:100%;resize:none;border:1px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;font:16px/1.4 var(--f-b);color:var(--ink);outline:0;-webkit-appearance:none}
+.xl textarea:focus{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc-soft)}
+.xb{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 14px;border:1px solid var(--ink);border-radius:12px;background:#fff;font-weight:700;font-size:15px;text-decoration:none;color:var(--ink);transition:transform .15s var(--ease)}
+.xb:active{transform:scale(.97)}.xb.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.row .xb{font-size:14px;padding:0 8px;white-space:nowrap}.row .xb svg{display:none}
+.xl svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.x1{margin:14px 0 4px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+.x1 h3{font-size:17px;font-weight:700}.x1 p{margin:2px 0 10px;font-size:13px;color:var(--sub)}
+.x1 .row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}

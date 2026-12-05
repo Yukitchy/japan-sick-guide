@@ -62,7 +62,7 @@ function render(){left();const s=sym(cur);
     $('#c3').innerHTML=m?detailHTML(m,{close:false}):`<div class="empty"><img class="il" src="img/pharmacy.webp" alt="" width="160" height="146"><p>Click a medicine to see<br>ingredients, price and where to buy.</p></div>`;
   }else{document.body.style.gridTemplateColumns='272px 1fr';$('#c2').hidden=true;
     const [n,t,sub,img]=cur==='about'?['','About this guide','',null]:G[cur];
-    const body={phrases:`<div>${phrasesHTML()}</div>`,doctor:`<div class="tiers">${tiersHTML()}</div>`,emergency:`<div class="cts">${contactsHTML()}</div>`,about:discHTML()}[cur];
+    const body={phrases:`<div>${phrasesHTML()}</div>${window.XLCARD}`,doctor:`<div class="tiers">${tiersHTML()}</div>`,emergency:`<div class="cts">${contactsHTML()}</div>`,about:discHTML()}[cur];
     $('#c3').innerHTML=`<div class="wide stag"><div style="display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--ink);margin-bottom:8px"><div><p class="lab"${cur==='emergency'?' style="color:var(--sos)"':''}>${n}</p><h2>${t}</h2><p class="sub">${sub}</p></div>${img?ill(img,120):''}</div>${body}</div>`}
 }
 window.onMed=id=>{m=id;render();$('#c3').scrollTop=0};

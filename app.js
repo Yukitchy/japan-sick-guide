@@ -1,5 +1,5 @@
 // スマホ表示（1023px以下）= 見比べボード mina-jsg-tabbar-01 案3「症状を押して進む」をそのまま移植（2026-12-04 決定）
-window.V={"tabs": [{"id": "med", "label": "Symptoms", "icon": "med", "blocks": ["symTiles"], "title": "What hurts?", "cls": ""}, {"id": "ph", "label": "Counter", "icon": "talk", "blocks": ["phrases"], "title": "At the counter", "cls": ""}, {"id": "doc", "label": "Doctor?", "icon": "doc", "blocks": ["tiers"], "title": "Pharmacy or doctor?", "cls": ""}, {"id": "sos", "label": "119", "icon": "sos", "blocks": ["contacts", "gap", "disc"], "title": "Emergency", "cls": "red"}]};
+window.V={"tabs": [{"id": "med", "label": "Symptoms", "icon": "med", "blocks": ["symTiles"], "title": "What hurts?", "cls": ""}, {"id": "ph", "label": "Counter", "icon": "talk", "blocks": ["phrases", "xl"], "title": "At the counter", "cls": ""}, {"id": "doc", "label": "Doctor?", "icon": "doc", "blocks": ["tiers"], "title": "Pharmacy or doctor?", "cls": ""}, {"id": "sos", "label": "119", "icon": "sos", "blocks": ["contacts", "gap", "disc"], "title": "Emergency", "cls": "red"}]};
 // 5案共通エンジン。各案の index.html は window.V（タブ構成と症状の見せ方）だけを持つ
 const H=window.HELP,M=window.MEDS,V=window.V,$=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -49,6 +49,7 @@ const B={
     <p class="credit">Illustrations: <a href="https://www.irasutoya.com/" rel="noopener">いらすとや (irasutoya.com)</a> · Medicine photos: Amazon.co.jp product pages</p>`,
   about:()=>`<p class="disc big">${esc(H.disclaimer)}</p><p class="disc">Medicine names, ingredients and prices were checked against maker pages and Amazon.co.jp on the date shown in each card. Products and prices change. Items marked “not verified” could not be confirmed.</p>
     <p class="credit">Illustrations: <a href="https://www.irasutoya.com/" rel="noopener">いらすとや (irasutoya.com)</a> · Medicine photos: Amazon.co.jp product pages</p>`,
+  xl:()=>window.XLCARD,
   gap:()=>'<div class="gap"></div>',
   lab:t=>`<h2 class="lab sec">${esc(t)}</h2>`};
 
